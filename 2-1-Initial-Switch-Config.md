@@ -1,9 +1,9 @@
 # Basic Switch Configuration and Navigation Commands
 ## Config Modes
 *  User EXEC Mode
-  * Basic monitoring
-  * router>
-  * Default mode
+   * Basic monitoring
+   * router>
+   * Default mode
 * Privileged EXEC Mode
   * Admin Access
   * router>#
