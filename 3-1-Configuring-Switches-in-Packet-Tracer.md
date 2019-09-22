@@ -1,4 +1,6 @@
 # Configuring Switches in Packet Tracer
+* enable secret _password_
+* service password encryption
 * SSH
   * lldp run
   * ip domain-lookup
@@ -22,4 +24,6 @@
   * exec-timeout 0 0
   * transport input ALL
   * do wr
+* show mac table
+  * show mac address-table
  
